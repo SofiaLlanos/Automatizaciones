@@ -1,0 +1,9 @@
+Power Shell
+.\venv\Scripts\Activate.ps1 activar entorno virtual
+
+Python
+python -m venv venv crear entorno virtual
+
+
+Git
+git restore --staged .
